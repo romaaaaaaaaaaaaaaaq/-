@@ -1,0 +1,59 @@
+@font-face {
+    font-family:"Pangolin";
+    src: url("Pangolin-Regular.ttf");
+}
+
+ body {
+    display: flex;
+    flex-direction:column;
+    justify-content: center;
+    align-items: center;
+    background-color: pink;
+    background-image: url("images/hgf.webp");
+    background-size: 10%;
+    
+
+    font-family: "Pangolin";
+
+    padding: 30px;
+ }
+ main {
+    width: 80%;
+    margin: auto;
+
+    background-color: palevioletred;
+
+    padding: 80px 30px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content:center;
+    align-items: center;
+
+
+    border: 3px solid blue;
+
+    
+ }
+h1{
+    background: linear-gradient(to right, violet,indigo,blue,green,yellow,orange,red);
+    -webkit-background-clip: text;
+    color: transparent;
+    text-align: center;
+    font-size: 48px;
+}
+p{
+    color:blue;
+    font-size: 24px;
+    text-align: center;
+
+}
+
+img{
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+
+
+    matgin-bottom :30px;s
+}
